@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 9 | 0 | 1 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 9 | 0 | 1 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 9 | 0 | 1 | 0 |
-| 360d | 2025-12-07 | 0 | 0 | 11 | 0 | 2 | 0 |
-| last720d | 2024-12-12 | 0 | 1 | 11 | 1 | 4 | 14 |
+| 30d | 2026-11-04 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 9 | 0 | 1 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 9 | 0 | 1 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 9 | 0 | 1 | 0 |
+| 360d | 2025-12-09 | 0 | 0 | 11 | 0 | 2 | 0 |
+| last720d | 2024-12-14 | 0 | 1 | 11 | 1 | 4 | 14 |
 
 ## Release assets
 
@@ -80,6 +80,24 @@ Lowest-scoring checks:
 | [gron-windows-amd64-0.7.1.zip](https://github.com/tomnomnom/gron/releases/download/v0.7.1/gron-windows-amd64-0.7.1.zip) | 3.8 MiB | `native/win/x64` |
 | [gron-windows-arm64-0.7.1.zip](https://github.com/tomnomnom/gron/releases/download/v0.7.1/gron-windows-arm64-0.7.1.zip) | 3.5 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **66** distros on [repology.org](https://repology.org/project/gron). **58** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.7.1` | ✅ latest |
+| Debian 14 | `0.7.1` | ✅ latest |
+| Debian 13 | `0.7.1` | ✅ latest |
+| Ubuntu 26.04 LTS | `0.7.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.7.1` | ✅ latest |
+| Arch | `0.7.1` | ✅ latest |
+| Homebrew | `0.7.1` | ✅ latest |
+| Nix unstable | `0.7.1` | ✅ latest |
+| Void | `0.7.1` | ✅ latest |
+| Alpine edge | `0.7.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.7.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for gron lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gron` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +107,4 @@ Install metadata for gron lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:35:50Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:18:35Z._

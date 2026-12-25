@@ -1,48 +1,5 @@
-- repo: nix_stable_24_11
-  srcname: gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: null
-  status: newest
-  summary: Make JSON greppable!
-  maintainers:
-    - fgaz@fgaz.me
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: null
-  status: newest
-  summary: Make JSON greppable!
-  maintainers:
-    - fgaz@fgaz.me
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-- repo: chocolatey
-  binname: gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: null
-  status: newest
-  summary: Make JSON greppable!
-- repo: nix_stable_25_11
-  srcname: gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: null
-  status: newest
-  summary: Make JSON greppable
-  maintainers:
-    - fgaz@fgaz.me
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: gron
   binnames:
     - gron
@@ -55,8 +12,36 @@
     - nickm@debian.org
   categories:
     - misc
-- repo: parrot
-  subrepo: parrot/main
+- repo: deepin_25
+  subrepo: community
+  srcname: gron
+  binnames:
+    - gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: 0.7.1-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nickm@debian.org
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: gron
+  binnames:
+    - gron
+  visiblename: gron
+  version: 0.6.1
+  origversion: 0.6.1-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nickm@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
   srcname: gron
   binnames:
     - gron
@@ -95,6 +80,20 @@
     - cielesti@protonmail.com
   licenses:
     - MIT
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: gron
+  binnames:
+    - gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: 0.7.1-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nickm@debian.org
+  categories:
+    - misc
 - repo: alpine_3_24
   subrepo: community
   srcname: gron
@@ -200,6 +199,13 @@
   summary: Makes JSON greppable
   licenses:
     - MIT
+- repo: chocolatey
+  binname: gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Make JSON greppable!
 - repo: debian_11
   subrepo: bullseye/main
   srcname: gron
@@ -244,62 +250,6 @@
     - misc
 - repo: debian_14
   subrepo: forky/main
-  srcname: gron
-  binnames:
-    - gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: 0.7.1-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nickm@debian.org
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: gron
-  binnames:
-    - gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: 0.7.1-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nickm@debian.org
-  categories:
-    - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: gron
-  binnames:
-    - gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: 0.7.1-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nickm@debian.org
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: gron
-  binnames:
-    - gron
-  visiblename: gron
-  version: 0.6.1
-  origversion: 0.6.1-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nickm@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
   srcname: gron
   binnames:
     - gron
@@ -473,6 +423,42 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_24_11
+  srcname: gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Make JSON greppable!
+  maintainers:
+    - fgaz@fgaz.me
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Make JSON greppable!
+  maintainers:
+    - fgaz@fgaz.me
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Make JSON greppable
+  maintainers:
+    - fgaz@fgaz.me
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: gron
   visiblename: gron
@@ -575,6 +561,34 @@
     - nickm@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: gron
+  binnames:
+    - gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: 0.7.1-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nickm@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: gron
+  binnames:
+    - gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: 0.7.1-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nickm@debian.org
+  categories:
+    - misc
 - repo: pkgsrc_2026_2
   srcname: textproc/gron
   binname: gron
@@ -667,20 +681,6 @@
     - nickm@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gron
-  binnames:
-    - gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: 0.7.1-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nickm@debian.org
-  categories:
-    - misc
 - repo: scoop
   subrepo: main
   binname: gron
@@ -751,20 +751,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: gron
-  binnames:
-    - gron
-  visiblename: gron
-  version: 0.7.1
-  origversion: 0.7.1-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nickm@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: gron
   binnames:
@@ -775,6 +761,20 @@
   status: newest
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - nickm@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: gron
+  binnames:
+    - gron
+  visiblename: gron
+  version: 0.7.1
+  origversion: 0.7.1-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - nickm@debian.org
   categories:
     - universe/misc
